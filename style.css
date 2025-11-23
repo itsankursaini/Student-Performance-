@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+h1 { color: #2c3e50; }
+input { margin: 5px; padding: 5px; }
+button { padding: 5px 10px; cursor: pointer; }
+#student-list { margin-bottom: 20px; }
+.student-card { margin: 5px 0; padding: 5px; border: 1px solid #ccc; }
